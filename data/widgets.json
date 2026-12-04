@@ -75,5 +75,13 @@
     "repo": "electerm-widget-native-rdp-no-tab",
     "subdir": "",
     "ref": "6052383516fcd24d13ce80c84688b39f7801ddbd"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-close-add-menu-on-bookmark-open",
+    "subdir": "",
+    "ref": "7feb249d9cf3a799c814960f39851362a14f58ce",
+    "author": "ZHAO Xudong"
   }
 ]
