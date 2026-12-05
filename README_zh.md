@@ -9,8 +9,6 @@ Node.js 权限。
 
 只是把 electerm 内置功能重新打包一遍的 widget 不收录，这里列的是应用本身没有的功能。
 
-[Electerm 文档](https://docs.electerm.org)
-
 ## 本地开发
 
 ```
