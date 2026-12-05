@@ -12,6 +12,8 @@ Node.js privileges.
 Widgets that merely repackage an electerm built-in are not listed here; the
 registry is for functionality that is not already in the app.
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## Local development
 
 ```
