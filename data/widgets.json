@@ -2,6 +2,48 @@
   {
     "host": "github.com",
     "owner": "electerm",
+    "repo": "electerm-widget-terminal-ansi-palette",
+    "subdir": "",
+    "ref": "28c25717b6b3063fd81a9c0020c551e677088c52"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-dynamic-time-theme",
+    "subdir": "",
+    "ref": "a008f2ff6f0e008bb469686b98f4f2fd6e9962dc"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-eye-care-mode",
+    "subdir": "",
+    "ref": "0bba567dfcd8d13bb4debe84ac2c3ff5160d0a94"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-high-contrast-theme",
+    "subdir": "",
+    "ref": "dce381d3b6e0c60f7f3906e61caf47975b7454b6"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-auto-day-night-theme",
+    "subdir": "",
+    "ref": "996891abad2859c44b64f5942b93b4380d8cff49"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
+    "repo": "electerm-widget-terminal-background",
+    "subdir": "",
+    "ref": "e8acea642978d29b9e9c44526e5912fb71013c23"
+  },
+  {
+    "host": "github.com",
+    "owner": "electerm",
     "repo": "electerm-widget-hide-ui-elements",
     "subdir": "",
     "ref": "9c18ded34f31c3ec89d34dd783734811e2396ca8"
