@@ -7,6 +7,24 @@
  */
 import { createHash } from 'node:crypto'
 
+export function validateLabels (labels, field) {
+  if (!Array.isArray(labels) || !labels.length) {
+    throw new Error(`${field} must be a non-empty array`)
+  }
+  const seen = new Set()
+  for (const label of labels) {
+    if (typeof label !== 'string' || !label || label !== label.trim()) {
+      throw new Error(`${field} must contain non-empty, trimmed strings`)
+    }
+    const key = label.toLowerCase()
+    if (seen.has(key)) {
+      throw new Error(`${field} contains a duplicate label: ${label}`)
+    }
+    seen.add(key)
+  }
+  return labels
+}
+
 /**
  * Compute a widget digest exactly as the electerm client does.
  *

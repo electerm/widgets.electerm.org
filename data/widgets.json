@@ -4,119 +4,153 @@
     "owner": "electerm",
     "repo": "electerm-widget-terminal-ansi-palette",
     "subdir": "",
-    "ref": "28c25717b6b3063fd81a9c0020c551e677088c52"
+    "ref": "28c25717b6b3063fd81a9c0020c551e677088c52",
+    "categories": ["Appearance"],
+    "tags": ["terminal", "ANSI", "colors", "palette"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-dynamic-time-theme",
     "subdir": "",
-    "ref": "a008f2ff6f0e008bb469686b98f4f2fd6e9962dc"
+    "ref": "a008f2ff6f0e008bb469686b98f4f2fd6e9962dc",
+    "categories": ["Appearance"],
+    "tags": ["terminal", "theme", "schedule", "brightness", "color temperature"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-eye-care-mode",
     "subdir": "",
-    "ref": "0bba567dfcd8d13bb4debe84ac2c3ff5160d0a94"
+    "ref": "0bba567dfcd8d13bb4debe84ac2c3ff5160d0a94",
+    "categories": ["Appearance", "Accessibility"],
+    "tags": ["terminal", "theme", "eye comfort", "soft colors"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-high-contrast-theme",
     "subdir": "",
-    "ref": "dce381d3b6e0c60f7f3906e61caf47975b7454b6"
+    "ref": "dce381d3b6e0c60f7f3906e61caf47975b7454b6",
+    "categories": ["Appearance", "Accessibility"],
+    "tags": ["terminal", "theme", "high contrast", "ANSI", "colors"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-auto-day-night-theme",
     "subdir": "",
-    "ref": "996891abad2859c44b64f5942b93b4380d8cff49"
+    "ref": "996891abad2859c44b64f5942b93b4380d8cff49",
+    "categories": ["Appearance"],
+    "tags": ["terminal", "theme", "schedule", "light mode", "dark mode"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-terminal-background",
     "subdir": "",
-    "ref": "e8acea642978d29b9e9c44526e5912fb71013c23"
+    "ref": "e8acea642978d29b9e9c44526e5912fb71013c23",
+    "categories": ["Appearance"],
+    "tags": ["terminal", "background", "colors"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-hide-ui-elements",
     "subdir": "",
-    "ref": "9c18ded34f31c3ec89d34dd783734811e2396ca8"
+    "ref": "9c18ded34f31c3ec89d34dd783734811e2396ca8",
+    "categories": ["Interface"],
+    "tags": ["visibility", "tab bar", "session icons", "footer"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-fatfish-watermark",
     "subdir": "",
-    "ref": "d9e67aef1d73d3e5ad8f4e5ac836d1a732731948"
+    "ref": "d9e67aef1d73d3e5ad8f4e5ac836d1a732731948",
+    "categories": ["Appearance"],
+    "tags": ["watermark", "Fatfish", "pixel art"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-passbolt-search",
     "subdir": "",
-    "ref": "60c04a6dd9787d9dfb3ad0bed295d598d96bc917"
+    "ref": "60c04a6dd9787d9dfb3ad0bed295d598d96bc917",
+    "categories": ["Security"],
+    "tags": ["Passbolt", "passwords", "search", "GPG"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-docker-cockpit",
     "subdir": "",
-    "ref": "1f7bcd7e190036a2885c4ef0b7c7efc322a0ec7b"
+    "ref": "1f7bcd7e190036a2885c4ef0b7c7efc322a0ec7b",
+    "categories": ["Developer Tools"],
+    "tags": ["Docker", "containers", "logs", "ports"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-tftp",
     "subdir": "",
-    "ref": "9ff38a73c5671756ecbc31582d043be1f90b3f20"
+    "ref": "9ff38a73c5671756ecbc31582d043be1f90b3f20",
+    "categories": ["File Transfer"],
+    "tags": ["TFTP", "server", "PXE", "network devices"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-hide-sftp-local",
     "subdir": "",
-    "ref": "4bb4c29ee9e90f3177aa2b7922d070f50c95ac1f"
+    "ref": "4bb4c29ee9e90f3177aa2b7922d070f50c95ac1f",
+    "categories": ["File Transfer", "Interface"],
+    "tags": ["SFTP", "layout", "visibility", "local files"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-swap-sftp-panes",
     "subdir": "",
-    "ref": "59dfafcdba5c9ea9a6ac0af020d444a3b3201c92"
+    "ref": "59dfafcdba5c9ea9a6ac0af020d444a3b3201c92",
+    "categories": ["File Transfer", "Interface"],
+    "tags": ["SFTP", "layout", "panes", "remote files"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-hide-ai-suggestions",
     "subdir": "",
-    "ref": "ba9ee0ea6bf4e99e3a1664441226ea7145afb3fc"
+    "ref": "ba9ee0ea6bf4e99e3a1664441226ea7145afb3fc",
+    "categories": ["Interface"],
+    "tags": ["terminal", "AI suggestions", "visibility"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-split-view-stack",
     "subdir": "",
-    "ref": "cab8aaab2d501c01483523d2028399cd3935d416"
+    "ref": "cab8aaab2d501c01483523d2028399cd3935d416",
+    "categories": ["Interface", "File Transfer"],
+    "tags": ["terminal", "SFTP", "layout", "split view"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-terminal-bg-stretch",
     "subdir": "",
-    "ref": "3951388fd7179ed2a60d0d1fe3034b26fe38511d"
+    "ref": "3951388fd7179ed2a60d0d1fe3034b26fe38511d",
+    "categories": ["Appearance"],
+    "tags": ["terminal", "background", "image scaling"]
   },
   {
     "host": "github.com",
     "owner": "electerm",
     "repo": "electerm-widget-native-rdp-no-tab",
     "subdir": "",
-    "ref": "6052383516fcd24d13ce80c84688b39f7801ddbd"
+    "ref": "6052383516fcd24d13ce80c84688b39f7801ddbd",
+    "categories": ["Remote Access", "Interface"],
+    "tags": ["RDP", "Windows", "Remote Desktop", "tabs"]
   },
   {
     "host": "github.com",
@@ -124,6 +158,8 @@
     "repo": "electerm-widget-close-add-menu-on-bookmark-open",
     "subdir": "",
     "ref": "7feb249d9cf3a799c814960f39851362a14f58ce",
-    "author": "ZHAO Xudong"
+    "author": "ZHAO Xudong",
+    "categories": ["Interface"],
+    "tags": ["bookmarks", "tab bar", "menus"]
   }
 ]

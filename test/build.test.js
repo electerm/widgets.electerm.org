@@ -5,13 +5,31 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
 import {
   computeDigest,
   escapeHtml,
   isSafeRelativePath,
   isSafeSegment,
-  sanitizeWidgetI18n
+  sanitizeWidgetI18n,
+  validateLabels
 } from '../scripts/lib/registry.mjs'
+
+test('every registered widget has categories and tags', async () => {
+  const specs = JSON.parse(await readFile(new URL('../data/widgets.json', import.meta.url), 'utf8'))
+  for (const spec of specs) {
+    for (const field of ['categories', 'tags']) {
+      validateLabels(spec[field], `${spec.repo}.${field}`)
+    }
+  }
+})
+
+test('registry labels preserve spelling and reject invalid or duplicate entries', () => {
+  assert.deepEqual(validateLabels(['SFTP', 'split view'], 'tags'), ['SFTP', 'split view'])
+  for (const invalid of [undefined, 'SFTP', [], [1], [''], [' '], [' SFTP'], ['SFTP', 'sftp']]) {
+    assert.throws(() => validateLabels(invalid, 'tags'), /tags/)
+  }
+})
 
 const SAMPLE = [
   { path: 'src/main.js', size: 10, sha256: 'a'.repeat(64) },

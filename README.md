@@ -47,7 +47,9 @@ Open a PR that appends an entry to `data/widgets.json`:
   "repo": "electerm-widget-tftp",
   "subdir": "",
   "ref": "<40-char lowercase hex commit sha>",
-  "author": "ZHAO Xudong"
+  "author": "ZHAO Xudong",
+  "categories": ["File Transfer"],
+  "tags": ["TFTP", "server", "PXE", "network devices"]
 }
 ```
 
@@ -55,6 +57,11 @@ Open a PR that appends an entry to `data/widgets.json`:
 branch); pinning a sha is what makes the digest reproducible. The widget's
 `package.json` must contain an `electerm` object whose `id` matches
 `^[a-z0-9-]+$`.
+
+Both `categories` and `tags` are required, non-empty arrays of unique English
+strings. Use broad categories and specific tags for features, protocols or
+tools. Reuse existing labels where possible. The registry publishes both
+arrays in the index and widget details, separately from `i18n`.
 
 `author` and `homepage` are optional. They are **fallbacks only**: a value in
 the widget's `package.json` (`electerm.author`, then `author`) always wins, and

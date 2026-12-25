@@ -44,7 +44,9 @@ npm run wdev         # wrangler dev，端口 26790
   "repo": "electerm-widget-tftp",
   "subdir": "",
   "ref": "<40 位小写十六进制 commit sha>",
-  "author": "ZHAO Xudong"
+  "author": "ZHAO Xudong",
+  "categories": ["File Transfer"],
+  "tags": ["TFTP", "server", "PXE", "network devices"]
 }
 ```
 

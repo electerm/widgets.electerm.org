@@ -33,7 +33,8 @@ import {
   computeDigest,
   isSafeRelativePath,
   isSafeSegment,
-  sanitizeWidgetI18n
+  sanitizeWidgetI18n,
+  validateLabels
 } from './lib/registry.mjs'
 import { renderSite } from './lib/render.mjs'
 
@@ -415,6 +416,8 @@ async function buildWidget (spec, workRoot) {
     version: meta.version,
     name: meta.name,
     description: meta.description,
+    categories: spec.categories,
+    tags: spec.tags,
     i18n: meta.i18n,
     author: meta.author,
     license: meta.license,
@@ -481,7 +484,9 @@ function validateSpecs (raw) {
     if (homepage && !safeHref(homepage)) {
       throw new Error(`data/widgets.json[${i}].homepage must be an http(s) URL`)
     }
-    return { host, owner, repo, subdir, ref, author, homepage }
+    const categories = validateLabels(spec.categories, `data/widgets.json[${i}].categories`)
+    const tags = validateLabels(spec.tags, `data/widgets.json[${i}].tags`)
+    return { host, owner, repo, subdir, ref, author, homepage, categories, tags }
   })
 }
 
