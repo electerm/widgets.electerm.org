@@ -58,7 +58,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-hide-ui-elements",
     "subdir": "",
-    "ref": "9c18ded34f31c3ec89d34dd783734811e2396ca8",
+    "ref": "0f86c27970acaffcf06a73ff060de0bf7c7ed9b6",
     "categories": ["Interface"],
     "tags": ["visibility", "tab bar", "session icons", "footer"]
   },
@@ -67,7 +67,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-fatfish-watermark",
     "subdir": "",
-    "ref": "d9e67aef1d73d3e5ad8f4e5ac836d1a732731948",
+    "ref": "f2650650c6d8290e17829ad96744486b4421a000",
     "categories": ["Appearance"],
     "tags": ["watermark", "Fatfish", "pixel art"]
   },
@@ -76,7 +76,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-passbolt-search",
     "subdir": "",
-    "ref": "60c04a6dd9787d9dfb3ad0bed295d598d96bc917",
+    "ref": "f9bd8cabd47ef3b97d0c146b91551a1e34ad33bc",
     "categories": ["Security"],
     "tags": ["Passbolt", "passwords", "search", "GPG"]
   },
@@ -85,7 +85,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-docker-cockpit",
     "subdir": "",
-    "ref": "1f7bcd7e190036a2885c4ef0b7c7efc322a0ec7b",
+    "ref": "372767b010d51a6855ce1352b10dee0e68a0db46",
     "categories": ["Developer Tools"],
     "tags": ["Docker", "containers", "logs", "ports"]
   },
@@ -94,7 +94,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-tftp",
     "subdir": "",
-    "ref": "9ff38a73c5671756ecbc31582d043be1f90b3f20",
+    "ref": "00e07a8574d6e4f7dead19e44f4bf839f8664d5f",
     "categories": ["File Transfer"],
     "tags": ["TFTP", "server", "PXE", "network devices"]
   },
@@ -103,7 +103,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-hide-sftp-local",
     "subdir": "",
-    "ref": "4bb4c29ee9e90f3177aa2b7922d070f50c95ac1f",
+    "ref": "9eb872d69e5a04cce60fc017cfc681ce2f3ab650",
     "categories": ["File Transfer", "Interface"],
     "tags": ["SFTP", "layout", "visibility", "local files"]
   },
@@ -112,7 +112,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-swap-sftp-panes",
     "subdir": "",
-    "ref": "59dfafcdba5c9ea9a6ac0af020d444a3b3201c92",
+    "ref": "41f42d2b89ce60f7109f7620e09ac072365f010f",
     "categories": ["File Transfer", "Interface"],
     "tags": ["SFTP", "layout", "panes", "remote files"]
   },
@@ -121,7 +121,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-hide-ai-suggestions",
     "subdir": "",
-    "ref": "ba9ee0ea6bf4e99e3a1664441226ea7145afb3fc",
+    "ref": "b39f969ff17747df7a9ced3187aa058d9f69005b",
     "categories": ["Interface"],
     "tags": ["terminal", "AI suggestions", "visibility"]
   },
@@ -130,7 +130,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-split-view-stack",
     "subdir": "",
-    "ref": "cab8aaab2d501c01483523d2028399cd3935d416",
+    "ref": "fbf91f335930fabdfbf775c2016932df947ce495",
     "categories": ["Interface", "File Transfer"],
     "tags": ["terminal", "SFTP", "layout", "split view"]
   },
@@ -139,7 +139,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-terminal-bg-stretch",
     "subdir": "",
-    "ref": "3951388fd7179ed2a60d0d1fe3034b26fe38511d",
+    "ref": "fa77d781fee829f4b95b9e67b4f7fa20e1781899",
     "categories": ["Appearance"],
     "tags": ["terminal", "background", "image scaling"]
   },
@@ -148,7 +148,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-native-rdp-no-tab",
     "subdir": "",
-    "ref": "6052383516fcd24d13ce80c84688b39f7801ddbd",
+    "ref": "4d623ae345c7404457531d59a98b33897003e626",
     "categories": ["Remote Access", "Interface"],
     "tags": ["RDP", "Windows", "Remote Desktop", "tabs"]
   },
@@ -157,7 +157,7 @@
     "owner": "electerm",
     "repo": "electerm-widget-close-add-menu-on-bookmark-open",
     "subdir": "",
-    "ref": "7feb249d9cf3a799c814960f39851362a14f58ce",
+    "ref": "188489a237ccda42e189e6392e34798a6fd28a29",
     "author": "ZHAO Xudong",
     "categories": ["Interface"],
     "tags": ["bookmarks", "tab bar", "menus"]
